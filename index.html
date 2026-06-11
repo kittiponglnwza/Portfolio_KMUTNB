@@ -1,29 +1,32 @@
 <!DOCTYPE html>
-<html>
+<html lang="th">
 
 <head>
-    <title>Portfolio</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kittipong Teerasee | Portfolio</title>
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
+    <!-- NAV -->
     <nav>
         <a href="#intro">Intro</a>
-        <a href="#about">About Me</a>
-        <a href="#skill">Skill</a>
-        <a href="#project">Project</a>
+        <a href="#about">About</a>
+        <a href="#skill">Skills</a>
+        <a href="#project">Projects</a>
         <a href="#achievements">Achievements</a>
         <a href="#education">Education</a>
         <a href="#contact">Contact</a>
     </nav>
 
+    <!-- INTRO -->
     <section id="intro">
-
         <div class="intro-text">
             <p class="intro-greeting">Hi!, my name is</p>
             <h1>Kittipong Teerasee</h1>
-            <h2>Computer Science Student - KMUTNB</h2>
+            <h2>Computer Science Student · KMUTNB</h2>
             <p class="intro-roles">
                 <span id="typewriter"></span><span class="cursor">|</span>
             </p>
@@ -32,35 +35,270 @@
                 <a href="#contact" class="cta-outline">Contact Me</a>
             </div>
         </div>
-
         <div class="intro-image">
             <img src="/Photo/me.png" alt="Kittipong Teerasee">
         </div>
-
     </section>
 
-    <section id="about" class="section-placeholder">
-        <h1>About Me</h1>
+    <!-- ABOUT -->
+    <section id="about" class="sec">
+        <div class="sec-container">
+            <h2 class="section-heading">About Me</h2>
+            <p class="section-sub">Get to know me</p>
+            <div class="about-grid">
+                <div class="about-text">
+                    <p>
+                        Hi, I'm <span class="accent">Kittipong (Top)</span>, a Computer Science student at KMUTNB.
+                        I love coding, robotics, web development, and AI.
+                    </p>
+                    <p>
+                        I have participated in several robotics competitions and enjoy
+                        creating innovative software projects.
+                    </p>
+                    <p>
+                        My goal is to become a skilled software developer and build
+                        technology that makes people's lives easier.
+                    </p>
+                </div>
+                <div class="about-image">
+                    <img src="/Photo/me.png" alt="Top">
+                </div>
+            </div>
+        </div>
     </section>
 
-    <section id="skill" class="section-placeholder">
-        <h1>Skill</h1>
+    <!-- SKILL -->
+    <section id="skill" class="sec">
+        <div class="sec-container">
+            <h2 class="section-heading">Skills</h2>
+            <p class="section-sub">What I work with</p>
+            <div class="skills-grid">
+
+                <div class="skill-card">
+                    <h3 class="skill-card-title">Programming</h3>
+                    <ul>
+                        <li>C Programming</li>
+                        <li>Python</li>
+                        <li>HTML / CSS</li>
+                        <li>JavaScript (พื้นฐาน)</li>
+                        <li>SQL</li>
+                    </ul>
+                </div>
+
+                <div class="skill-card">
+                    <h3 class="skill-card-title">Web Development</h3>
+                    <ul>
+                        <li>Responsive Web Design</li>
+                        <li>Frontend Development</li>
+                        <li>Git & GitHub</li>
+                        <li>Website Deployment</li>
+                    </ul>
+                </div>
+
+                <div class="skill-card">
+                    <h3 class="skill-card-title">Computer Science</h3>
+                    <ul>
+                        <li>Database Systems</li>
+                        <li>Data Structures & Algorithms</li>
+                        <li>Numerical Methods</li>
+                        <li>Linux System Administration</li>
+                    </ul>
+                </div>
+
+                <div class="skill-card">
+                    <h3 class="skill-card-title">AI & Technology</h3>
+                    <ul>
+                        <li>Machine Learning Fundamentals</li>
+                        <li>AI Application Development</li>
+                        <li>Prompt Engineering</li>
+                        <li>AI Tools Integration</li>
+                    </ul>
+                </div>
+
+                <div class="skill-card">
+                    <h3 class="skill-card-title">Robotics</h3>
+                    <ul>
+                        <li>Robot Programming</li>
+                        <li>Embedded Systems Basics</li>
+                        <li>Competition Robotics</li>
+                        <li>Problem Solving</li>
+                    </ul>
+                </div>
+
+                <div class="skill-card">
+                    <h3 class="skill-card-title">Tools</h3>
+                    <ul>
+                        <li>Visual Studio Code</li>
+                        <li>Git & GitHub</li>
+                        <li>MySQL</li>
+                        <li>Linux</li>
+                        <li>Docker</li>
+                    </ul>
+                </div>
+
+                <div class="skill-card skill-card--wide">
+                    <h3 class="skill-card-title">Soft Skills</h3>
+                    <ul>
+                        <li>Teamwork</li>
+                        <li>Problem Solving</li>
+                        <li>Self Learning</li>
+                        <li>Project Planning</li>
+                        <li>Critical Thinking</li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
     </section>
 
-    <section id="project" class="section-placeholder">
-        <h1>Project</h1>
+    <!-- PROJECT -->
+    <section id="project" class="sec">
+        <div class="sec-container">
+            <h2 class="section-heading">Projects</h2>
+            <p class="section-sub">Things I've built</p>
+            <div class="projects-grid">
+
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3 class="project-title">Project JARVIS</h3>
+                        <a href="#" class="project-link">GitHub ↗</a>
+                    </div>
+                    <p class="project-desc">
+                        Iron Man-style AI voice assistant for Windows — rule-based voice control with Gemini AI integration for natural language responses.
+                    </p>
+                    <div class="project-tags">
+                        <span class="tag">Python</span>
+                        <span class="tag">Gemini AI</span>
+                        <span class="tag">Speech Recognition</span>
+                        <span class="tag">Windows</span>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3 class="project-title">MONG-HA-PONG</h3>
+                        <a href="#" class="project-link">GitHub ↗</a>
+                    </div>
+                    <p class="project-desc">
+                        Valorant-themed reflex web game with jumpscare rounds, webcam capture, and face-meme analysis via FastAPI backend.
+                    </p>
+                    <div class="project-tags">
+                        <span class="tag">React</span>
+                        <span class="tag">FastAPI</span>
+                        <span class="tag">Python</span>
+                        <span class="tag">Tailwind CSS</span>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3 class="project-title">Homelab Stack</h3>
+                        <a href="#" class="project-link">GitHub ↗</a>
+                    </div>
+                    <p class="project-desc">
+                        Self-hosted infrastructure with Homepage dashboard, Uptime Kuma, Grafana monitoring, Portainer, and Netdata with remote iPad access.
+                    </p>
+                    <div class="project-tags">
+                        <span class="tag">Docker</span>
+                        <span class="tag">Linux</span>
+                        <span class="tag">Grafana</span>
+                        <span class="tag">Portainer</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
     </section>
 
-    <section id="achievements" class="section-placeholder">
-        <h1>Achievements</h1>
+    <!-- ACHIEVEMENTS -->
+    <section id="achievements" class="sec">
+        <div class="sec-container">
+            <h2 class="section-heading">Achievements</h2>
+            <p class="section-sub">Highlights & milestones</p>
+            <div class="achievements-list">
+
+                <div class="achievement-item">
+                    <span class="achievement-year">2024</span>
+                    <div class="achievement-body">
+                        <h3 class="achievement-title">Achievement Title</h3>
+                        <p class="achievement-desc">Description of this achievement — แก้ตรงนี้ได้เลย</p>
+                    </div>
+                </div>
+
+                <div class="achievement-item">
+                    <span class="achievement-year">2023</span>
+                    <div class="achievement-body">
+                        <h3 class="achievement-title">Robotics Competition</h3>
+                        <p class="achievement-desc">Participated in national robotics competition — แก้ตรงนี้ได้เลย</p>
+                    </div>
+                </div>
+
+                <div class="achievement-item">
+                    <span class="achievement-year">2022</span>
+                    <div class="achievement-body">
+                        <h3 class="achievement-title">Achievement Title</h3>
+                        <p class="achievement-desc">Description of this achievement — แก้ตรงนี้ได้เลย</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
     </section>
 
-    <section id="education" class="section-placeholder">
-        <h1>Education</h1>
+    <!-- EDUCATION -->
+    <section id="education" class="sec">
+        <div class="sec-container">
+            <h2 class="section-heading">Education</h2>
+            <p class="section-sub">Academic background</p>
+            <div class="edu-list">
+
+                <div class="edu-card">
+                    <div class="edu-meta">
+                        <span class="edu-period">2022 — Present</span>
+                        <span class="edu-badge">Year 3</span>
+                    </div>
+                    <h3 class="edu-degree">Bachelor of Science in Computer Science</h3>
+                    <p class="edu-school">King Mongkut's University of Technology North Bangkok (KMUTNB)</p>
+                    <p class="edu-detail">Faculty of Science, Applied, and Engineering Sciences</p>
+                </div>
+
+                <div class="edu-card">
+                    <div class="edu-meta">
+                        <span class="edu-period">2019 — 2022</span>
+                    </div>
+                    <h3 class="edu-degree">High School — แก้ได้เลย</h3>
+                    <p class="edu-school">School Name Here</p>
+                    <p class="edu-detail">Science-Math Program</p>
+                </div>
+
+            </div>
+        </div>
     </section>
 
-    <section id="contact" class="section-placeholder">
-        <h1>Contact</h1>
+    <!-- CONTACT -->
+    <section id="contact" class="sec">
+        <div class="sec-container">
+            <h2 class="section-heading">Contact</h2>
+            <p class="section-sub">Let's connect</p>
+            <p class="contact-text">
+                I'm open to internship opportunities, collaborations, or just a chat.<br>
+                Feel free to reach out anytime.
+            </p>
+            <div class="contact-links">
+                <a href="mailto:your@email.com" class="contact-link">
+                    <span class="contact-label">email</span>
+                    your@email.com
+                </a>
+                <a href="https://github.com/yourusername" class="contact-link" target="_blank">
+                    <span class="contact-label">github</span>
+                    github.com/yourusername
+                </a>
+                <a href="https://linkedin.com/in/yourusername" class="contact-link" target="_blank">
+                    <span class="contact-label">linkedin</span>
+                    linkedin.com/in/yourusername
+                </a>
+            </div>
+        </div>
     </section>
 
     <script>
