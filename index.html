@@ -2,15 +2,98 @@
 <html>
 
 <head>
-    <link rel="stylesheet" href="style.css">
     <title>Portfolio</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
-    <center>
-    <h1> Test TopZ</h1>
-    <img src="/Photo/me.png" width="200" >
-    </center>
+
+    <nav>
+        <a href="#intro">Intro</a>
+        <a href="#about">About Me</a>
+        <a href="#skill">Skill</a>
+        <a href="#project">Project</a>
+        <a href="#achievements">Achievements</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <section id="intro">
+
+        <div class="intro-text">
+            <p class="intro-greeting">Hi!, my name is</p>
+            <h1>Kittipong Teerasee</h1>
+            <h2>Computer Science Student - KMUTNB</h2>
+            <p class="intro-roles">
+                <span id="typewriter"></span><span class="cursor">|</span>
+            </p>
+            <div class="intro-btns">
+                <a href="#project" class="cta-btn">View Projects</a>
+                <a href="#contact" class="cta-outline">Contact Me</a>
+            </div>
+        </div>
+
+        <div class="intro-image">
+            <img src="/Photo/me.png" alt="Kittipong Teerasee">
+        </div>
+
+    </section>
+
+    <section id="about" class="section-placeholder">
+        <h1>About Me</h1>
+    </section>
+
+    <section id="skill" class="section-placeholder">
+        <h1>Skill</h1>
+    </section>
+
+    <section id="project" class="section-placeholder">
+        <h1>Project</h1>
+    </section>
+
+    <section id="achievements" class="section-placeholder">
+        <h1>Achievements</h1>
+    </section>
+
+    <section id="education" class="section-placeholder">
+        <h1>Education</h1>
+    </section>
+
+    <section id="contact" class="section-placeholder">
+        <h1>Contact</h1>
+    </section>
+
+    <script>
+        const roles = ["Robotics", "AI", "Linux", "Web Development", "Full-Stack Developer"];
+        let roleIndex = 0;
+        let charIndex = 0;
+        let isDeleting = false;
+        const el = document.getElementById("typewriter");
+
+        function typeWriter() {
+            const current = roles[roleIndex];
+            if (!isDeleting) {
+                el.textContent = current.substring(0, charIndex + 1);
+                charIndex++;
+                if (charIndex === current.length) {
+                    isDeleting = true;
+                    setTimeout(typeWriter, 1500);
+                    return;
+                }
+            } else {
+                el.textContent = current.substring(0, charIndex - 1);
+                charIndex--;
+                if (charIndex === 0) {
+                    isDeleting = false;
+                    roleIndex = (roleIndex + 1) % roles.length;
+                }
+            }
+            setTimeout(typeWriter, isDeleting ? 60 : 100);
+        }
+
+        typeWriter();
+    </script>
+
 </body>
 
 </html>
